@@ -11,7 +11,7 @@ sys.path.append(script_dir)
 from configure import configure_ocr_model
 
 
-working_dir = Path(__file__).parent.parent.parent
+working_dir = Path(__file__).parent.parent.resolve()
 install_path = working_dir / Path("install-mxu")
 version = len(sys.argv) > 1 and sys.argv[1] or "v0.0.1"
 
@@ -48,10 +48,6 @@ def install_resource():
 
     configure_ocr_model()
 
-    shutil.copy2(
-        working_dir / "assets" / "logo.ico",
-        install_path,
-    )
     shutil.copytree(
         working_dir / "assets" / "resource",
         install_path / "resource",
@@ -74,7 +70,7 @@ def install_resource():
 
 
 def install_chores():
-    for file in ["CONTACT.md", "README.md", "LICENSE", "requirements.txt"]:
+    for file in ["README.md", "LICENSE"]:
         shutil.copy2(
             working_dir / file,
             install_path,
