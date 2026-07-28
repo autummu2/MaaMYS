@@ -160,8 +160,7 @@ jobs:
       - name: Create MXU version
         shell: bash
         run: |
-          ./install/python/python.exe ./tools/install_mxu.py ${{ needs.meta.outputs.tag }}
-          cp -rpvn install/python/. install-mxu/python/
+          python ./tools/install_mxu.py ${{ needs.meta.outputs.tag }}
 
       - name: Copy MFA files to main version
         shell: bash
