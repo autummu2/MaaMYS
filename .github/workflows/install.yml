@@ -6,7 +6,7 @@ env:
   # - 设置 VERSION 为具体版本号时（如 v1.2.3），下载指定版本
   MAAFW_VERSION: ""
   MFAA_VERSION: ""
-  MXU_VERSION:
+  MXU_VERSION: ""
   app_name: MaaMBBS
 
 on:
@@ -125,7 +125,7 @@ jobs:
         with:
           repository: MistEO/MXU
           fileName: "MXU-win-${{ matrix.arch }}*"
-          tag: ${{ env.MXU_version }}
+          tag: ${{ env.MXU_VERSION }}
           out-file-path: "MXU"
           extract: true
 
