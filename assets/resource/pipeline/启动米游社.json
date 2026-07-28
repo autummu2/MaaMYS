@@ -1,0 +1,106 @@
+{
+    "启动米游社":{
+        "next": [
+            "Flag_未登录",
+            "Flag_个人主页",
+            "[JumpBack]Click_跳过",
+            "[JumpBack]Click_退出频道设置",
+            "[JumpBack]Click_我知道了",
+            "[JumpBack]Click_同意并继续",
+            "[JumpBack]Click_我的",
+            "[JumpBack]StartApp_MBBS"
+        ]
+    },
+    "StartApp_MBBS": {
+        "action": "StartApp",
+        "package": "com.mihoyo.hyperion"
+    },
+
+    "Click_跳过":{
+        "action": "Click",
+        "recognition": "OCR",
+        "roi": [549,20,171,154],
+        "expected": [
+            "跳过"
+        ]
+
+    },
+    "Click_同意并继续":{
+        "action": "Click",
+        "recognition": "OCR",
+        "roi": [369,798,186,84],
+        "expected": [
+            "同意"
+        ]
+    },
+    "Click_我知道了":{
+        "action": "Click",
+        "recognition": "OCR",
+        "roi": [68,740,587,168],
+        "expected": [
+            "我知道了"
+        ]
+    },
+    "Click_我的":{
+        "action": "Click",
+        "recognition": "OCR",
+        "roi": [521,1144,199,136],
+        "expected": [
+            "我的"
+        ]
+        },
+    "Flag_个人主页":{
+        "recognition": "TemplateMatch",
+        "template": [
+            "个人主页/右上功能页.png"
+        ],
+        "roi": [598,0,122,147],
+        "next": [
+            "Click_首页"
+        ]
+    },
+    "Flag_游戏已启动":{
+        "recognition": "OCR",
+        "expected": [
+            "米游社"
+        ]
+    },
+    "Flag_未登录":{
+        "recognition": "OCR",
+        "roi": [28,370,656,336],
+        "expected": [
+            "短信登录"
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded":"❗账号未登录",
+            "display":"notification"
+        }
+    },
+    "Click_首页":{
+        "recognition": "OCR",
+        "action": "Click",
+        "roi": [0,1137,169,143],
+        "expected": [
+            "首页"
+        ],
+        "next": [
+            "Flag_首页",
+            "Click_首页"
+        ]
+    },
+    "Click_退出频道设置":{
+        "recognition": "TemplateMatch",
+        "action": "Click",
+        "template": [
+            "首页/退出频道设置.png"
+        ],
+        "roi": [0,0,114,150]
+    },
+    "Flag_首页":{
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
+        "roi": [604,0,116,150]
+    }
+}

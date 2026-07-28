@@ -1,0 +1,120 @@
+{
+
+    "原神签到":{
+        "next": [
+            "Flag_首页_原神签到",
+            "[JumpBack]返回首页"
+        ]
+    },
+    "Flag_首页_原神签到":{
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
+        "roi": [604,0,116,150],
+        "next": [
+            "Click_原神板块",
+            "Swipe_向右滑动板块_原神"
+        ]
+    },
+    "Swipe_向左滑动板块_原神":{
+        "action": "Swipe",
+        "begin": [551,61,20,32],
+        "end": [25,62,20,32],
+        "duration": 1000,
+        "next": [
+            "Click_原神板块"
+        ]
+    },
+    "Swipe_向右滑动板块_原神":{
+        "action": "Swipe",
+        "begin": [25,62,20,32],
+        "end": [551,61,20,32],
+        "duration": 1000,
+        "next": [
+            "Click_原神板块",
+            "Swipe_向左滑动板块_原神"
+        ]
+    },
+    "Click_原神板块":{
+        "recognition":  "OCR",
+        "expected": "原神",
+        "action": "Click",
+        "roi": [2,39,708,77],
+        "next": [
+            "Flag_原神板块",
+            "Click_原神板块"
+        ]
+    },
+    "Flag_原神板块":{
+        "recognition": "OCR",
+        "expected": "观测",
+        "roi": [7,311,697,98],
+        "next": [
+            "Click_签到福利_原神"
+        ]
+    },
+    "Click_签到福利_原神":{
+        "action": "Click",
+        "recognition": "OCR",
+        "expected": [
+            "签到"
+        ],
+        "roi": [26,107,675,151],
+        "next": [
+            "Flag_原神每日签到",
+            "Click_签到福利_原神"
+        ]
+    },
+    "Flag_原神每日签到":{
+        "recognition": "TemplateMatch",
+        "template": [
+            "原神/每日签到账号切换.png"
+        ],
+        "roi": [253,141,42,56],
+        "next": [
+            "Swipe_签到页向上滑动_原神"
+        ]
+    },
+    "Swipe_签到页向上滑动_原神":{
+        "action": "Swipe",
+        "begin": [333,885,42,44],
+        "end": [337,600,42,44],
+        "duration": 1000,
+        "end_hold": 200,
+        "post_wait_freezes": 500,
+        "next": [
+            "Click_点击签到_原神",
+            "Node_已签到"
+        ]
+    },
+    "Node_已签到":{
+        "next": [
+            "返回首页"
+        ]
+    },
+    "Click_点击签到_原神":{
+        "recognition": "TemplateMatch",
+        "template": [
+            "原神/签到日角标.png"
+        ],
+        "action": "Click",
+        "next": [
+            "ClickKey_签到成功返回_原神"
+        ]
+    },
+    "ClickKey_签到成功返回_原神":{
+        "recognition": "OCR",
+        "expected": [
+            "签到成功"
+        ],
+        "roi": [220,342,275,158],
+        "action": "ClickKey",
+        "key": [
+            4
+        ],
+        "next": [
+            "返回首页"
+        ]
+    }
+}

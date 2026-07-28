@@ -1,0 +1,182 @@
+{
+    "绝区零签到": {
+        "next": [
+            "Flag_首页_绝区零签到",
+            "[JumpBack]返回首页"
+        ]
+    },
+    "Flag_首页_绝区零签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
+        "roi": [
+            604,
+            0,
+            116,
+            150
+        ],
+        "next": [
+            "Click_绝区零板块",
+            "Swipe_向右滑动板块_绝区零"
+        ]
+    },
+    "Swipe_向左滑动板块_绝区零": {
+        "action": "Swipe",
+        "begin": [
+            551,
+            61,
+            20,
+            32
+        ],
+        "end": [
+            25,
+            62,
+            20,
+            32
+        ],
+        "duration": 1000,
+        "next": [
+            "Click_绝区零板块"
+        ]
+    },
+    "Swipe_向右滑动板块_绝区零": {
+        "action": "Swipe",
+        "begin": [
+            25,
+            62,
+            20,
+            32
+        ],
+        "end": [
+            551,
+            61,
+            20,
+            32
+        ],
+        "duration": 1000,
+        "next": [
+            "Click_绝区零板块",
+            "Swipe_向左滑动板块_绝区零"
+        ]
+    },
+    "Click_绝区零板块": {
+        "recognition": "OCR",
+        "expected": [
+            "绝区零",
+            "绝",
+            "区",
+            "零"
+        ],
+        "action": "Click",
+        "roi": [
+            2,
+            39,
+            708,
+            77
+        ],
+        "next": [
+            "Flag_绝区零板块",
+            "Click_绝区零板块"
+        ]
+    },
+    "Flag_绝区零板块": {
+        "recognition": "OCR",
+        "expected": [
+            "咖啡馆"
+        ],
+        "roi": [
+            7,
+            311,
+            697,
+            98
+        ],
+        "next": [
+            "Click_签到福利_绝区零"
+        ]
+    },
+    "Click_签到福利_绝区零": {
+        "action": "Click",
+        "recognition": "OCR",
+        "expected": [
+            "签到"
+        ],
+        "roi": [
+            26,
+            107,
+            675,
+            151
+        ],
+        "next": [
+            "Flag_绝区零每日签到",
+            "Click_签到福利_绝区零"
+        ]
+    },
+    "Flag_绝区零每日签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "绝区零/每日签到账号切换.png"
+        ],
+        "roi": [
+            267,
+            135,
+            67,
+            746
+        ],
+        "next": [
+            "Swipe_签到页向上滑动_绝区零"
+        ]
+    },
+    "Swipe_签到页向上滑动_绝区零": {
+        "action": "Swipe",
+        "begin": [
+            333,
+            885,
+            42,
+            44
+        ],
+        "end": [
+            337,
+            600,
+            42,
+            44
+        ],
+        "duration": 1000,
+        "end_hold": 200,
+        "post_wait_freezes": 500,
+        "next": [
+            "Click_点击签到_绝区零",
+            "Node_已签到"
+        ]
+    },
+    "Click_点击签到_绝区零": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "绝区零/签到日角标.png"
+        ],
+        "action": "Click",
+        "threshold": 0.85,
+        "next": [
+            "ClickKey_签到成功返回_绝区零"
+        ]
+    },
+    "ClickKey_签到成功返回_绝区零": {
+        "recognition": "OCR",
+        "expected": [
+            "签到成功"
+        ],
+        "roi": [
+            189,
+            342,
+            348,
+            158
+        ],
+        "action": "ClickKey",
+        "key": [
+            4
+        ],
+        "next": [
+            "返回首页"
+        ]
+    }
+}

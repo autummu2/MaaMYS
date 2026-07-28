@@ -1,0 +1,22 @@
+{
+    "返回首页":{
+        "next": [
+            "Flag_首页",
+            "[JumpBack]Click_跳过",
+            "[JumpBack]Click_退出频道设置",
+            "[JumpBack]Click_我知道了",
+            "[JumpBack]Click_同意并继续",
+            "[JumpBack]Click_回顶部"
+        ]
+    },
+    "Click_回顶部":{
+        "recognition": "OCR",
+        "action": "Click",
+        "roi": [0,1137,169,143],
+        "expected": [
+            "回顶部"
+        ],
+        "next": [
+        ]
+    }
+}

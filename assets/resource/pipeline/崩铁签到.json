@@ -1,0 +1,195 @@
+{
+    "崩铁签到": {
+        "next": [
+            "Flag_首页_崩铁签到",
+            "[JumpBack]返回首页"
+        ]
+    },
+    "Flag_首页_崩铁签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
+        "roi": [
+            604,
+            0,
+            116,
+            150
+        ],
+        "next": [
+            "Click_崩铁板块",
+            "Swipe_向右滑动板块_崩铁"
+        ]
+    },
+    "Swipe_向左滑动板块_崩铁": {
+        "action": "Swipe",
+        "begin": [
+            551,
+            61,
+            20,
+            32
+        ],
+        "end": [
+            25,
+            62,
+            20,
+            32
+        ],
+        "duration": 1000,
+        "next": [
+            "Click_崩铁板块"
+        ]
+    },
+    "Swipe_向右滑动板块_崩铁": {
+        "action": "Swipe",
+        "begin": [
+            25,
+            62,
+            20,
+            32
+        ],
+        "end": [
+            551,
+            61,
+            20,
+            32
+        ],
+        "duration": 1000,
+        "next": [
+            "Click_崩铁板块",
+            "Swipe_向左滑动板块_崩铁"
+        ]
+    },
+    "Click_崩铁板块": {
+        "recognition": "OCR",
+        "expected": [
+            "崩坏",
+            "星穹",
+            "铁道"
+        ],
+        "action": "Click",
+        "roi": [
+            2,
+            39,
+            708,
+            77
+        ],
+        "next": [
+            "Flag_崩铁板块",
+            "Click_崩铁板块"
+        ]
+    },
+    "Flag_崩铁板块": {
+        "recognition": "OCR",
+        "expected": [
+            "候车室"
+        ],
+        "roi": [
+            7,
+            311,
+            697,
+            98
+        ],
+        "next": [
+            "Click_签到福利_崩铁"
+        ]
+    },
+    "Click_签到福利_崩铁": {
+        "action": "Click",
+        "recognition": "OCR",
+        "expected": [
+            "签到"
+        ],
+        "roi": [
+            26,
+            107,
+            675,
+            151
+        ],
+        "next": [
+            "Flag_崩铁每日签到",
+            "Click_签到福利_崩铁"
+        ]
+    },
+    "Flag_崩铁每日签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "崩铁/每日签到账号切换.png"
+        ],
+        "roi": [
+            271,
+            191,
+            55,
+            747
+        ],
+        "next": [
+            "Swipe_签到页向上滑动_崩铁"
+        ]
+    },
+    "Swipe_签到页向上滑动_崩铁": {
+        "action": "Swipe",
+        "begin": [
+            333,
+            885,
+            42,
+            44
+        ],
+        "end": [
+            337,
+            536,
+            42,
+            44
+        ],
+        "duration": 1000,
+        "end_hold": 200,
+        "post_wait_freezes": 500,
+        "next": [
+            "Click_点击签到_崩铁",
+            "Node_已签到"
+        ]
+    },
+    "Click_点击签到_崩铁": {
+        "recognition": "ColorMatch",
+        "roi": [
+            53,
+            200,
+            616,
+            969
+        ],
+        "lower": [
+            250,
+            160,
+            32
+        ],
+        "upper": [
+            255,
+            180,
+            52
+        ],
+        "count": 1200,
+        "action": "Click",
+        "connected": true,
+        "next": [
+            "ClickKey_签到成功返回_崩铁"
+        ]
+    },
+    "ClickKey_签到成功返回_崩铁": {
+        "recognition": "OCR",
+        "expected": [
+            "签到成功"
+        ],
+        "roi": [
+            189,
+            342,
+            348,
+            158
+        ],
+        "action": "ClickKey",
+        "key": [
+            4
+        ],
+        "next": [
+            "返回首页"
+        ]
+    }
+}
