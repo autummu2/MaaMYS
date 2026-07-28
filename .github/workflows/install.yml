@@ -6,7 +6,7 @@ env:
   # - 设置 VERSION 为具体版本号时（如 v1.2.3），下载指定版本
   MAAFW_VERSION: ""
   MFAA_VERSION: ""
-  MXU_VERSION: ""
+  MXU_VERSION: "v2.3.1"
   app_name: MaaMBBS
 
 on:
