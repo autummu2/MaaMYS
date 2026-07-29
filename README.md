@@ -4,8 +4,7 @@
 
 ## MaaMBBS
 
-基于图像识别的米游社每日签到自动化工具。图像技术 + 模拟控制，解放双手！
-由 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 强力驱动！
+基于图像识别的米游社签到小助手
 
 </div>
 
