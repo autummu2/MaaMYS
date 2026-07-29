@@ -1,6 +1,4 @@
 <!-- markdownlint-disable MD007 MD033 MD041 -->
-<div align="center">
-  <img alt="LOGO" src="docs/zh_cn/MaaMBBS.png" width="96" height="96" />
 
 ## MaaMBBS
 
