@@ -1,43 +1,42 @@
-<!-- markdownlint-disable MD033 MD041 -->
-<p align="center">
-  <img alt="LOGO" src="https://cdn.jsdelivr.net/gh/MaaAssistantArknights/design@main/v1/icons/maa-logo_512x512.png" width="256" height="256" />
-</p>
-
+<!-- markdownlint-disable MD007 MD033 MD041 -->
 <div align="center">
+  <img alt="LOGO" src="docs/zh_cn/MaaMBBS.png" width="96" height="96" />
 
-# MaaPracticeBoilerplate
+## MaaMBBS
+
+基于图像识别的米游社每日签到自动化工具。图像技术 + 模拟控制，解放双手！
+由 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 强力驱动！
 
 </div>
 
-本仓库为 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 所提供的项目模板，开发者可基于此模板直接创建自己的 MaaXXX 项目。
+## 功能列表
 
-> **MaaFramework** 是基于图像识别技术、运用 [MAA](https://github.com/MaaAssistantArknights/MaaAssistantArknights) 开发经验去芜存菁、完全重写的新一代自动化黑盒测试框架。
-> 低代码的同时仍拥有高扩展性，旨在打造一款丰富、领先、且实用的开源库，助力开发者轻松编写出更好的黑盒测试程序，并推广普及。
+- [x] **启动米游社**
+- [x] **原神签到**
+- [x] **未定事件簿签到**
+- [x] **崩坏: 星穹铁道签到**
+- [x] **绝区零签到**
 
-## 即刻开始
+## 如何使用
 
-**请不要直接克隆本仓库！你应该通过模板创建自己的项目！**  
+下载请查看 [Releases](https://github.com/autummu2/MaaMBBS/releases) 页面。
 
-请阅读 [如何开发](./docs/zh_cn/develop/how_to_develop.md)。
-
-向本模板仓库提交改动前，请阅读 [PR 规范](./docs/zh_cn/develop/pull_request_guidelines.md)。
-
-## 生态共建
-
-MAA 正计划建设为一类项目，而非舟的单一软件。
-
-若您的项目依赖于 MaaFramework，我们欢迎您将它命名为 MaaXXX, MXA, MAX 等等。当然，这是许可而不是限制，您也可以自由选择其他与 MAA 无关的名字，完全取决于您自己的想法！
-
-同时，我们也非常欢迎您提出 PR，在 [社区项目列表](https://github.com/MaaXYZ/MaaFramework#%E7%A4%BE%E5%8C%BA%E9%A1%B9%E7%9B%AE) 中添加上您的项目！
-
-## 常见问题
-
-请阅读 [常见问题](./docs/zh_cn/develop/faq.md)。
+解压后运行 `MaaMBBS.exe` 即可。
 
 ## 鸣谢
 
-本项目由 **[MaaFramework](https://github.com/MaaXYZ/MaaFramework)** 强力驱动！
+感谢自动化测试框架 **[MaaFramework](https://github.com/MaaXYZ/MaaFramework)** 开发者的贡献。
 
-感谢以下开发者对本项目作出的贡献（下面链接改成你自己的项目地址）:
+感谢通用图形化界面项目 **[MFAAvalonia](https://github.com/SweetSmellFox/MFAAvalonia)** 开发者的贡献。
 
-[![Contributors](https://contrib.rocks/image?repo=MaaXYZ/MaaFramework&max=1000)](https://github.com/MaaXYZ/MaaFramework/graphs/contributors)
+感谢通用图形化界面项目 **[MXU](https://github.com/MaaXYZ/MaaXU)** 开发者的贡献。
+
+
+
+[![Contributors](https://contrib.rocks/image?repo=autummu2/MaaMBBS&max=100)](https://github.com/autummu2/MaaMBBS/graphs/contributors)
+
+## 免责声明
+
+- 本项目仅用于**个人编程学习、代码练习与技术交流**。任何其他第三方自行下载、复制、运行、二次修改并使用本项目的行为，均属于其独立自愿行为。在使用过程中，本项目可能存在意想不到的 Bug，因项目漏洞、文本理解有歧义、异常操作导致的账号问题等，本项目作者不承担任何责任，请在确保在阅读完用户手册后谨慎使用！
+- 本项目上传至开源平台，仅用于个人代码备份、版本管理与维护等，无任何面向公众的工具分发、服务提供意图。
+- 本项目严禁用于代练、批量挂机等牟利及违规行为。本项目仅供学习交流使用，不得用于商业用途。
