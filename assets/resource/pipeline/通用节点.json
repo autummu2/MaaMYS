@@ -1,5 +1,6 @@
 {
     "返回首页":{
+        "post_delay": 1000,
         "next": [
             "Flag_首页",
             "[JumpBack]Click_跳过",
