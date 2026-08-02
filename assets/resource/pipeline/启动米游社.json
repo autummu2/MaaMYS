@@ -6,6 +6,7 @@
             "[JumpBack]Click_跳过",
             "[JumpBack]Click_退出频道设置",
             "[JumpBack]Click_我知道了",
+            "[JumpBack]Click_宣传弹窗关闭",
             "[JumpBack]Click_同意并继续",
             "[JumpBack]Click_我的",
             "[JumpBack]StartApp_MBBS"
@@ -133,6 +134,13 @@
             0,
             114,
             150
+        ]
+    },
+    "Click_宣传弹窗关闭":{
+        "action": "Click",
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/弹窗下方关闭键.png"
         ]
     },
     "Flag_首页": {
