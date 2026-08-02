@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD007 MD033 MD041 -->
 
-## MaaMBBS
+## <p align="center">MaaMBBS</p>
 
-基于图像识别的米游社签到小助手
+<p align="center">基于图像识别的米游社签到小助手</p>
 
 </div>
 
