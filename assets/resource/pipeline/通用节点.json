@@ -3,7 +3,7 @@
         "post_delay": 1000,
         "next": [
             "Flag_首页",
-            "[JumpBack]Click_跳过",
+            "[JumpBack]Flag_跳过",
             "[JumpBack]Click_退出频道设置",
             "[JumpBack]Click_我知道了",
             "[JumpBack]Click_同意并继续",

@@ -3,7 +3,7 @@
         "next": [
             "Flag_未登录",
             "Flag_个人主页",
-            "[JumpBack]Click_跳过",
+            "[JumpBack]Flag_跳过",
             "[JumpBack]Click_退出频道设置",
             "[JumpBack]Click_我知道了",
             "[JumpBack]Click_宣传弹窗关闭",
@@ -16,7 +16,7 @@
         "action": "StartApp",
         "package": "com.mihoyo.hyperion"
     },
-    "Click_跳过": {
+    "Flag_跳过": {
         "action": "DoNothing",
         "recognition": "OCR",
         "roi": [
