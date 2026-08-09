@@ -40,7 +40,7 @@
         "recognition":  "OCR",
         "expected": "原神",
         "action": "Click",
-        "roi": [2,39,708,77],
+        "roi": [2,48,596,61],
         "next": [
             "Flag_原神板块",
             "Click_原神板块"
@@ -108,7 +108,7 @@
         "expected": [
             "签到成功"
         ],
-        "roi": [220,342,275,158],
+        "roi": [220,342,275,398],
         "action": "ClickKey",
         "key": [
             4
