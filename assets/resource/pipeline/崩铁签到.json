@@ -16,12 +16,17 @@
             116,
             150
         ],
+        "pre_wait_freezes": 1000,
         "next": [
             "Click_崩铁板块",
             "Swipe_向右滑动板块_崩铁"
         ]
     },
     "Swipe_向左滑动板块_崩铁": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
         "action": "Swipe",
         "begin": [
             551,
@@ -41,6 +46,10 @@
         ]
     },
     "Swipe_向右滑动板块_崩铁": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
         "action": "Swipe",
         "begin": [
             25,
