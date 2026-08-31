@@ -7,6 +7,7 @@
             "[JumpBack]Click_退出频道设置",
             "[JumpBack]Click_我知道了",
             "[JumpBack]Click_同意并继续",
+            "[JumpBack]Click_更新下次再说",
             "[JumpBack]Click_回顶部",
             "[JumpBack]Click_宣传弹窗关闭"
         ]
@@ -19,6 +20,14 @@
             "回顶部"
         ],
         "next": [
+        ]
+    },
+    "Click_更新下次再说":{
+        "recognition": "OCR",
+        "action": "Click",
+        "roi": [163,792,394,139],
+        "expected": [
+            "下次再说"
         ]
     }
 }
