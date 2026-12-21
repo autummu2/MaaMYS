@@ -1,0 +1,145 @@
+{
+    "星布谷地签到": {
+        "next": [
+            "Flag_首页_星布谷地签到",
+            "[JumpBack]返回首页"
+        ]
+    },
+    "Flag_首页_星布谷地签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "首页/右上搜索.png"
+        ],
+        "roi": [
+            604,
+            0,
+            116,
+            150
+        ],
+        "pre_wait_freezes": 1000,
+        "next": [
+            "进入星布谷地板块"
+        ]
+    },
+    "进入星布谷地板块": {
+        "action": "Custom",
+        "custom_action": "EnterGameChannel",
+        "custom_action_param": {
+            "name": "星布谷地",
+            "expected": [
+                "星布谷地"
+            ],
+            "verify": "Flag_星布谷地板块",
+            "verify_expected": [
+                "星空街市",
+                "交友区"
+            ]
+        },
+        "next": [
+            "Click_签到福利_星布谷地"
+        ],
+        "on_error": [
+            "停止任务"
+        ]
+    },
+    "Flag_星布谷地板块": {
+        "recognition": "OCR",
+        "expected": [
+            "星空街市",
+            "交友区"
+        ],
+        "roi": [
+            7,
+            311,
+            697,
+            98
+        ],
+        "next": [
+            "Click_签到福利_星布谷地"
+        ]
+    },
+    "Click_签到福利_星布谷地": {
+        "action": "Click",
+        "recognition": "OCR",
+        "expected": [
+            "签到"
+        ],
+        "roi": [
+            26,
+            107,
+            675,
+            151
+        ],
+        "post_wait_freezes": 500,
+        "next": [
+            "Flag_星布谷地每日签到",
+            "Click_签到福利_星布谷地"
+        ]
+    },
+    "Flag_星布谷地每日签到": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "星布谷地/每日签到账号切换.png"
+        ],
+        "roi": [
+            240,
+            125,
+            100,
+            70
+        ],
+        "next": [
+            "Swipe_签到页向上滑动_星布谷地"
+        ]
+    },
+    "Swipe_签到页向上滑动_星布谷地": {
+        "action": "Swipe",
+        "begin": [
+            333,
+            885,
+            42,
+            44
+        ],
+        "end": [
+            337,
+            600,
+            42,
+            44
+        ],
+        "duration": 1000,
+        "end_hold": 200,
+        "post_wait_freezes": 500,
+        "next": [
+            "Click_点击签到_星布谷地",
+            "Node_已签到"
+        ]
+    },
+    "Click_点击签到_星布谷地": {
+        "recognition": "TemplateMatch",
+        "template": [
+            "星布谷地/签到日角标.png"
+        ],
+        "action": "Click",
+        "next": [
+            "ClickKey_签到成功返回_星布谷地"
+        ]
+    },
+    "ClickKey_签到成功返回_星布谷地": {
+        "recognition": "OCR",
+        "expected": [
+            "签到成功"
+        ],
+        "roi": [
+            140,
+            300,
+            440,
+            440
+        ],
+        "action": "ClickKey",
+        "key": [
+            4
+        ],
+        "next": [
+            "返回首页"
+        ]
+    }
+}
