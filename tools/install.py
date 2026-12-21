@@ -140,6 +140,15 @@ def install_agent():
         dirs_exist_ok=True,
     )
 
+    # 安装目录中 interface.json 与 agent/ 同级，修正 agent 脚本路径
+    interface_path = install_path / "interface.json"
+    with open(interface_path, "r", encoding="utf-8") as f:
+        interface = jsonc.load(f)
+    interface.setdefault("agent", {})
+    interface["agent"]["child_args"] = ["-u", "./agent/main.py"]
+    with open(interface_path, "w", encoding="utf-8") as f:
+        jsonc.dump(interface, f, ensure_ascii=False, indent=4)
+
 
 if __name__ == "__main__":
     install_deps()

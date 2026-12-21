@@ -14,48 +14,30 @@
         "roi": [604,0,116,150],
         "pre_wait_freezes": 1000,
         "next": [
-            "Click_未定板块",
-            "Swipe_向右滑动板块_未定"
+            "进入未定板块"
         ]
     },
-    "Swipe_向左滑动板块_未定":{
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
-        ],
-        "action": "Swipe",
-        "begin": [551,61,20,32],
-        "end": [25,62,20,32],
-        "duration": 1000,
+    "进入未定板块":{
+        "action": "Custom",
+        "custom_action": "EnterGameChannel",
+        "custom_action_param": {
+            "name": "未定事件簿",
+            "expected": [
+                "未定事件簿",
+                "未定事件",
+                "未定"
+            ],
+            "verify": "Flag_未定板块",
+            "verify_expected": [
+                "律所",
+                "同人文"
+            ]
+        },
         "next": [
-            "Click_未定板块"
-        ]
-    },
-    "Swipe_向右滑动板块_未定":{
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
+            "Click_签到福利_未定"
         ],
-        "action": "Swipe",
-        "begin": [25,62,20,32],
-        "end": [551,61,20,32],
-        "duration": 1000,
-        "next": [
-            "Click_未定板块",
-            "Swipe_向左滑动板块_未定"
-        ]
-    },
-    "Click_未定板块":{
-        "recognition":  "OCR",
-        "expected":[
-            "未定",
-            "事件"
-        ],
-        "action": "Click",
-        "roi": [2,48,596,61],
-        "next": [
-            "Flag_未定板块",
-            "Click_未定板块"
+        "on_error": [
+            "停止任务"
         ]
     },
     "Flag_未定板块":{

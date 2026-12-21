@@ -18,71 +18,28 @@
         ],
         "pre_wait_freezes": 1000,
         "next": [
-            "Click_绝区零板块",
-            "Swipe_向左滑动板块_绝区零"
+            "进入绝区零板块"
         ]
     },
-    "Swipe_向左滑动板块_绝区零": {
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
-        ],
-        "action": "Swipe",
-        "begin": [
-            551,
-            61,
-            20,
-            32
-        ],
-        "end": [
-            25,
-            62,
-            20,
-            32
-        ],
-        "duration": 1000,
+    "进入绝区零板块": {
+        "action": "Custom",
+        "custom_action": "EnterGameChannel",
+        "custom_action_param": {
+            "name": "绝区零",
+            "expected": [
+                "绝区零",
+                "绝区"
+            ],
+            "verify": "Flag_绝区零板块",
+            "verify_expected": [
+                "咖啡馆"
+            ]
+        },
         "next": [
-            "Click_绝区零板块"
-        ]
-    },
-    "Swipe_向右滑动板块_绝区零": {
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
+            "Click_签到福利_绝区零"
         ],
-        "action": "Swipe",
-        "begin": [
-            25,
-            62,
-            20,
-            32
-        ],
-        "end": [
-            551,
-            61,
-            20,
-            32
-        ],
-        "duration": 1000,
-        "next": [
-            "Click_绝区零板块",
-            "Swipe_向右滑动板块_绝区零"
-        ]
-    },
-    "Click_绝区零板块": {
-        "recognition": "OCR",
-        "expected": [
-            "绝区零",
-            "绝",
-            "区",
-            "零"
-        ],
-        "action": "Click",
-        "roi": [2,48,596,61],
-        "next": [
-            "Flag_绝区零板块",
-            "Click_绝区零板块",
-            "Swipe_向左滑动板块_绝区零"
+        "on_error": [
+            "停止任务"
         ]
     },
     "Flag_绝区零板块": {

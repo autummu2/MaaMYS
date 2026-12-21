@@ -18,69 +18,28 @@
         ],
         "pre_wait_freezes": 1000,
         "next": [
-            "Click_崩铁板块",
-            "Swipe_向右滑动板块_崩铁"
+            "进入崩铁板块"
         ]
     },
-    "Swipe_向左滑动板块_崩铁": {
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
-        ],
-        "action": "Swipe",
-        "begin": [
-            551,
-            61,
-            20,
-            32
-        ],
-        "end": [
-            25,
-            62,
-            20,
-            32
-        ],
-        "duration": 1000,
+    "进入崩铁板块": {
+        "action": "Custom",
+        "custom_action": "EnterGameChannel",
+        "custom_action_param": {
+            "name": "崩坏：星穹铁道",
+            "expected": [
+                "星穹铁道",
+                "崩坏[:：]?星穹"
+            ],
+            "verify": "Flag_崩铁板块",
+            "verify_expected": [
+                "候车室"
+            ]
+        },
         "next": [
-            "Click_崩铁板块"
-        ]
-    },
-    "Swipe_向右滑动板块_崩铁": {
-        "recognition": "TemplateMatch",
-        "template": [
-            "首页/右上搜索.png"
+            "Click_签到福利_崩铁"
         ],
-        "action": "Swipe",
-        "begin": [
-            25,
-            62,
-            20,
-            32
-        ],
-        "end": [
-            551,
-            61,
-            20,
-            32
-        ],
-        "duration": 1000,
-        "next": [
-            "Click_崩铁板块",
-            "Swipe_向左滑动板块_崩铁"
-        ]
-    },
-    "Click_崩铁板块": {
-        "recognition": "OCR",
-        "expected": [
-            "崩坏",
-            "星穹",
-            "铁道"
-        ],
-        "action": "Click",
-        "roi": [2,48,596,61],
-        "next": [
-            "Flag_崩铁板块",
-            "Click_崩铁板块"
+        "on_error": [
+            "停止任务"
         ]
     },
     "Flag_崩铁板块": {

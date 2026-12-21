@@ -3,6 +3,7 @@ import sys
 from maa.agent.agent_server import AgentServer
 from maa.toolkit import Toolkit
 
+import enter_channel
 import my_action
 import my_reco
 

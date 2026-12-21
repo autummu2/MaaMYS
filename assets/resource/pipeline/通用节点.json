@@ -29,5 +29,12 @@
         "expected": [
             "下次再说"
         ]
+    },
+    "停止任务":{
+        "action": "StopTask",
+        "focus": {
+            "Node.Action.Starting": "任务出错，已停止",
+            "display": "notification"
+        }
     }
 }
