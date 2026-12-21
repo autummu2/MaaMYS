@@ -9,8 +9,8 @@ from maa.custom_action import CustomAction
 from maa.define import OCRResult
 
 
-TAB_OCR_NODE = "_mbbs_tab_ocr"
-VERIFY_OCR_NODE = "_mbbs_verify_ocr"
+TAB_OCR_NODE = "_mys_tab_ocr"
+VERIFY_OCR_NODE = "_mys_verify_ocr"
 
 
 def _log(msg: str) -> None:

@@ -1,12 +1,12 @@
 <!-- markdownlint-disable MD033 MD041 -->
 
-# MaaMBBS AI Agent 开发守则
+# MaaMYS AI Agent 开发守则
 
-欢迎参与 MaaMBBS 的开发！本守则帮助 AI Agent 理解项目结构、编码规范与协作方式。
+欢迎参与 MaaMYS 的开发！本守则帮助 AI Agent 理解项目结构、编码规范与协作方式。
 
 > **参考来源**：本守则参考了 [MaaTOT](https://github.com/Coxwtwo/MaaTOT) 项目的
 > [AGENTS.md](https://github.com/Coxwtwo/MaaTOT/blob/main/AGENTS.md)（结构与核心原则），
-> 并结合 MaaMBBS 的实际目录、Pipeline 写法与 Python Agent 实现进行改写。
+> 并结合 MaaMYS 的实际目录、Pipeline 写法与 Python Agent 实现进行改写。
 > 上游协议以 [MaaFramework 官方文档](https://github.com/MaaXYZ/MaaFramework/tree/main/docs/zh_cn) 为准。
 
 ---
@@ -35,7 +35,7 @@
 
 ## 项目概览
 
-MaaMBBS 是基于 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 开发的**米游社签到小助手**。
+MaaMYS 是基于 [MaaFramework](https://github.com/MaaXYZ/MaaFramework) 开发的**米游社签到小助手**。
 
 - **Pipeline**：`assets/resource/pipeline/` 下的 JSON 定义任务链（识别 → 操作 → 再识别）。
   - `启动米游社.json`：启动应用、首页/弹窗处理。
@@ -150,6 +150,6 @@ MaaFramework 协议细节请直接查阅上游文档（访问网页），本项�
 ## 参考来源
 
 - MaaTOT 项目 AI Agent 开发指南：<https://github.com/Coxwtwo/MaaTOT/blob/main/AGENTS.md>
-  （本守则沿用其「首要准则」「编码规范要点」「审查重点」的组织方式与核心原则，并按 MaaMBBS 的目录与现状调整）。
+  （本守则沿用其「首要准则」「编码规范要点」「审查重点」的组织方式与核心原则，并按 MaaMYS 的目录与现状调整）。
 - MaaFramework 官方文档与 JSON Schema（`deps/tools/*.schema.json`，版本 v6.0.0）。
-- MaaMBBS 现有文档：`docs/zh_cn/develop/`。
+- MaaMYS 现有文档：`docs/zh_cn/develop/`。

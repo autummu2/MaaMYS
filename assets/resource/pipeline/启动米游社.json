@@ -10,10 +10,10 @@
             "[JumpBack]Click_同意并继续",
             "[JumpBack]Click_更新下次再说",
             "[JumpBack]Click_我的",
-            "[JumpBack]StartApp_MBBS"
+            "[JumpBack]StartApp_MYS"
         ]
     },
-    "StartApp_MBBS": {
+    "StartApp_MYS": {
         "action": "StartApp",
         "package": "com.mihoyo.hyperion"
     },

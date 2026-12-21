@@ -70,7 +70,7 @@ def install_resource():
         interface = jsonc.load(f)
 
     interface["version"] = version
-    interface["title"] = f"MaaMBBS {version}"
+    interface["title"] = f"MaaMYS {version}"
 
 
     with open(install_path / "interface.json", "w", encoding="utf-8") as f:

@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD007 MD033 MD041 -->
 
-## <p align="center">MaaMBBS</p>
+## <p align="center">MaaMYS</p>
 
 <p align="center">基于图像识别的米游社签到小助手</p>
 
@@ -17,9 +17,9 @@
 
 ## 如何使用
 
-下载请查看 [Releases](https://github.com/autummu2/MaaMBBS/releases) 页面。
+下载请查看 [Releases](https://github.com/autummu2/MaaMYS/releases) 页面。
 
-解压后运行 `MaaMBBS.exe` 即可。
+解压后运行 `MaaMYS.exe` 即可。
 
 ## 鸣谢
 
@@ -31,7 +31,7 @@
 
 
 
-[![Contributors](https://contrib.rocks/image?repo=autummu2/MaaMBBS&max=100)](https://github.com/autummu2/MaaMBBS/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=autummu2/MaaMYS&max=100)](https://github.com/autummu2/MaaMYS/graphs/contributors)
 
 ## 免责声明
 
