@@ -53,6 +53,7 @@
             587,
             168
         ],
+        "post_wait_freezes": 1000,
         "expected": [
             "我知道了"
         ]
