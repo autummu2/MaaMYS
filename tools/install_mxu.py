@@ -96,6 +96,8 @@ def install_agent():
     with open(interface_path, "r", encoding="utf-8") as f:
         interface = jsonc.load(f)
     interface.setdefault("agent", {})
+    if sys.platform.startswith("win") and (working_dir / "install" / "python" / "python.exe").exists():
+        interface["agent"]["child_exec"] = "./python/python.exe"
     interface["agent"]["child_args"] = ["-u", "./agent/main.py"]
     with open(interface_path, "w", encoding="utf-8") as f:
         jsonc.dump(interface, f, ensure_ascii=False, indent=4)

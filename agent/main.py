@@ -1,4 +1,10 @@
 import sys
+from pathlib import Path
+
+# 嵌入式 Python 以隔离模式运行，脚本所在目录不会自动加入 sys.path
+_SCRIPT_DIR = str(Path(__file__).resolve().parent)
+if _SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPT_DIR)
 
 from maa.agent.agent_server import AgentServer
 from maa.toolkit import Toolkit
@@ -9,6 +15,7 @@ import my_reco
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     Toolkit.init_option("./")
 
     if len(sys.argv) < 2:

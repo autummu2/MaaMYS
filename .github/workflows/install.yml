@@ -146,6 +146,12 @@ jobs:
           rm -f "${ARCHIVE_FILE_PATH}"
           echo "Archive cleanup command executed for MXU."
 
+      - name: Setup Embedded Python
+        shell: bash
+        run: |
+          python tools/setup_embed_python.py
+          ./install/python/python.exe -m pip install --no-warn-script-location -r requirements.txt
+
       - name: Install
         shell: bash
         run: |
@@ -156,6 +162,8 @@ jobs:
         shell: bash
         run: |
           python ./tools/install_mxu.py ${{ needs.meta.outputs.tag }}
+          mkdir -p install-mxu/python
+          cp -rpvn install/python/. install-mxu/python/
 
       - name: Copy MFA files to main version
         shell: bash
