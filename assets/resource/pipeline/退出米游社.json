@@ -1,0 +1,10 @@
+{
+    "退出米游社": {
+        "action": "StopApp",
+        "package": "com.mihoyo.hyperion",
+        "focus": {
+            "Node.Action.Starting": "已退出米游社",
+            "display": "notification"
+        }
+    }
+}
