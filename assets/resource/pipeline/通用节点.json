@@ -4,13 +4,55 @@
         "next": [
             "Flag_首页",
             "[JumpBack]Flag_跳过",
-            "[JumpBack]Click_退出频道设置",
             "[JumpBack]Click_我知道了",
             "[JumpBack]Click_同意并继续",
             "[JumpBack]Click_更新下次再说",
+            "[JumpBack]Click_宣传弹窗关闭",
             "[JumpBack]Click_回顶部",
-            "[JumpBack]Click_宣传弹窗关闭"
+            "[JumpBack]Click_底部首页",
+            "[JumpBack]ClickKey_返回",
+            "[JumpBack]Click_退出频道设置",
+            "[JumpBack]StartApp_MYS_恢复"
+        ],
+        "on_error": [
+            "停止任务"
         ]
+    },
+    "Click_底部首页":{
+        "recognition": "OCR",
+        "action": "Click",
+        "roi": [0,1137,169,143],
+        "expected": [
+            "首页"
+        ],
+        "max_hit": 1,
+        "post_wait_freezes": {
+            "time": 500,
+            "target": [0,0,0,0],
+            "timeout": 2000
+        }
+    },
+    "ClickKey_返回":{
+        "action": "ClickKey",
+        "key": [
+            4
+        ],
+        "max_hit": 2,
+        "post_wait_freezes": {
+            "time": 500,
+            "target": [0,0,0,0],
+            "timeout": 2000
+        }
+    },
+    "StartApp_MYS_恢复":{
+        "action": "StartApp",
+        "package": "com.mihoyo.hyperion",
+        "max_hit": 1,
+        "post_wait_freezes": {
+            "time": 500,
+            "target": [0,0,0,0],
+            "timeout": 5000
+        }
     },
     "Click_回顶部":{
         "recognition": "OCR",
@@ -19,6 +61,7 @@
         "expected": [
             "回顶部"
         ],
+        "max_hit": 2,
         "next": [
         ]
     },
@@ -28,7 +71,8 @@
         "roi": [163,792,394,139],
         "expected": [
             "下次再说"
-        ]
+        ],
+        "max_hit": 3
     },
     "停止任务":{
         "action": "StopTask",
